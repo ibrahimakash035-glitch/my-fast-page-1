@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link rel="stylesheet" href="in.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+   
+   
+   
+    <!--test-->
+  
+   <nav class="navbar navbar-expand-lg bg-success">
+  <div class="container-fluid">
+     <a class="navbar-brand" href="#"><img src="./im/New folder/Brazil.webp" alt="logo" height="50px"> </a>
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">Link</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Dropdown
+          </a>
+
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">Action</a></li>
+            <li><a class="dropdown-item" href="#">Another action</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li>
+          </ul>
+        </li>
+       
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+      <!--Nav End-->
+
+      <!--solider-->
+
+      <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="./im/New folder/download.jpg" class="d-block w-100" alt="..." height="550px">
+    </div>
+
+    <div class="carousel-item">
+      <img src="./im/New folder/images (1).jpg" class="d-block w-100" alt="..." height="550px">
+    </div>
+
+    <div class="carousel-item">
+      <img src="./im/New folder/images.jpg" class="d-block w-100" alt="..." height="550px">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+
+<!--solider End-->
+<section>
+<div class="card" style="width: 18rem;">
+  <img src="./im/New folder/anarkoli.jpg " alt="" class="rounded-circle" height="180px">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+</section>
+
+<section>
+<div class="card" style="width: 18rem;">
+  <img src="./im/New folder/anarkoli.jpg " alt="" class="rounded-circle" height="180px">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+</section>
+
+<section>
+<div class="card" style="width: 18rem;">
+  <img src="./im/New folder/anarkoli.jpg " alt="" class="rounded-circle" height="180px">
+  <div class="card-body">
+    <h5 class="card-title">Card title</h5>
+    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+    <a href="#" class="btn btn-primary">Go somewhere</a>
+  </div>
+</div>
+</section>
+<!--client feedback start-->
+<section class="py-4 bg-light">
+    <dib class="container">
+        <h2 class="text-center">Client Feedback</h2>
+        <div class="row g-4">
+          <!--Feedback 1-->
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100 text-center p-3">
+              <img src="./im/New folder/y.jpg" alt="" class="rounded-circle" height="180px">
+              <h4> Neymar Jr </h4>
+              <p> Amazing Service! I Am very Happy.</p>
+              <p>✮✮✮✮✮</p>
+              </div>
+          </div>
+
+
+          <!--Feedback 2-->
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100 text-center p-3">
+              <img src="./ibrahim.jpg" alt="" class="rounded-circle" height="180px">
+              <h4> Toberi Foll </h4>
+              <p> Amazing Service! I Am very Happy.</p>
+              <p>✮✮✮✮✮</p>
+              </div>
+          </div>
+
+          <!--Feedback 3-->
+          <div class="col-md-4">
+            <div class="card shadow-sm h-100 text-center p-3">
+              <img src="./Dagon.jpg" alt="" class="rounded-circle" height="180px">
+              <h4> Doragon Foll </h4>
+              <p> Amazing Service! I Am very Happy.</p>
+              <p>✮✮✮✮✮</p>
+              </div>
+          </div>
+
+            </section>
+
+            <!--client feedback End-->
+
+
+
+
+
+            
+
+    
+    
+  <script src="script js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+
+</body>
+</html>
+
